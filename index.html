@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="I’m Vanthala Anitha, an aspiring MERN Full-Stack Developer from Visakhapatnam."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Vanthala Anitha | Portfolio</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-bar">
+        <a class="brand" href="#home">Vanthala Anitha</a>
+        <div class="header-actions">
+          <button
+            class="theme-toggle"
+            id="theme-toggle"
+            type="button"
+            aria-label="Switch to dark mode"
+            aria-pressed="false"
+          >
+            <span class="theme-icon" aria-hidden="true">☾</span>
+            <span class="theme-label">Dark</span>
+          </button>
+          <button
+            class="menu-toggle"
+            id="menu-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="primary-navigation"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+      <nav id="primary-navigation" aria-label="Main navigation">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#skills">Technical Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" aria-labelledby="home-title">
+        <p>Available for internships &amp; full-time</p>
+        <h1 id="home-title">
+          Vanthala <span class="name-accent">Anitha</span>
+        </h1>
+        <h2 aria-label="Full-Stack Developer and MERN Developer">
+          <span class="typing-text" id="typing-text" aria-hidden="true">Full-Stack Developer</span>
+        </h2>
+        <p>
+          I’m from Visakhapatnam, pursuing a B.Sc. in Mathematics and learning
+          full-stack web development.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects">View projects</a>
+          <a href="#contact">Connect with me</a>
+        </div>
+        <a class="scroll-cue" href="#about">
+          <span>Scroll to explore</span>
+          <span aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <section id="about" aria-labelledby="about-title" data-reveal>
+        <h2 id="about-title">About Me</h2>
+        <p>
+          I am an aspiring Full-Stack Developer passionate about building
+          responsive, user-friendly, and innovative web applications. I have
+          knowledge of Python, JavaScript, React.js, Node.js, Express.js, and
+          MongoDB. I enjoy solving problems, learning new technologies, and
+          developing real-world projects. I am interested in both frontend and
+          backend development and continuously improving my technical and
+          communication skills. My strengths include problem-solving, teamwork,
+          adaptability, and a willingness to learn. I enjoy playing chess and
+          blogging in my free time. I am looking for opportunities to apply my
+          skills, gain practical experience, collaborate with professionals, and
+          grow as a Full-Stack Developer. Let's connect and build something
+          amazing!
+        </p>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-title" data-reveal>
+        <h2 id="skills-title">Technical Skills</h2>
+        <p>Technologies I work with and continue to develop:</p>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>React.js</li>
+          <li>Node.js</li>
+          <li>MongoDB</li>
+        </ul>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-title" data-reveal>
+        <h2 id="projects-title">Projects</h2>
+        <div class="project-grid">
+          <article class="project-card" data-reveal>
+            <h3>Aarogya Drishti</h3>
+            <p class="project-description">
+              Aarogya Drishti is the oral cancer screening platform I worked on
+              for AAROHAN Hackathon 2026.<br />
+              It uses the MERN stack.
+            </p>
+            <h4>Tech stack</h4>
+            <ul class="project-tech-list" aria-label="Aarogya Drishti tech stack">
+              <li>MongoDB</li>
+              <li>Express.js</li>
+              <li>React.js</li>
+              <li>Node.js</li>
+            </ul>
+            <div class="project-actions">
+              <a
+                class="project-button"
+                href="https://github.com/anithavanthala/Arogya-drishti"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+              <button
+                class="project-button is-unavailable"
+                type="button"
+                disabled
+                title="A live demo URL has not been provided."
+              >
+                Live Demo unavailable
+              </button>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <h3>Workout Logger</h3>
+            <p class="project-description">
+              A workout tracking project for recording exercise sessions and
+              keeping training activity organized.
+            </p>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <h3>Photo Gallery</h3>
+            <p class="project-description">
+              I built Photo Gallery with a React client and a Node.js/Express
+              backend.<br />
+              It uses MongoDB, and its backend is live on Render.
+            </p>
+            <h4>Tech stack</h4>
+            <ul class="project-tech-list" aria-label="Photo Gallery tech stack">
+              <li>React.js</li>
+              <li>Node.js</li>
+              <li>Express.js</li>
+              <li>MongoDB</li>
+            </ul>
+            <div class="project-actions">
+              <a
+                class="project-button"
+                href="https://github.com/anithavanthala/photo-gallery"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                GitHub
+              </a>
+              <a
+                class="project-button project-button-secondary"
+                href="https://photo-gallery-backend-is98.onrender.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                title="Opens the deployed Photo Gallery backend."
+              >
+                Live Demo (backend)
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="other-projects">
+          <h3>Other GitHub Projects</h3>
+          <ul class="other-project-list">
+            <li>
+              <a href="https://github.com/anithavanthala/PRORTFOLIO-PROJECT" target="_blank" rel="noopener noreferrer">
+                PRORTFOLIO-PROJECT
+                <span>View repository</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/anithavanthala/FREELANCE-MICROTASK" target="_blank" rel="noopener noreferrer">
+                FREELANCE-MICROTASK
+                <span>View repository</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/anithavanthala/build-a-bright-future-for-birds-and-the-plant" target="_blank" rel="noopener noreferrer">
+                Build a Bright Future for Birds and the Plant
+                <span>View repository</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/anithavanthala/ITDA" target="_blank" rel="noopener noreferrer">
+                ITDA
+                <span>View repository</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="education" aria-labelledby="education-title" data-reveal>
+        <h2 id="education-title">Education</h2>
+        <article data-reveal>
+          <h3>B.Sc. Mathematics</h3>
+          <p>Govt Degree College, Tagarapuvala · Andhra University</p>
+          <p>Aug 2023 – Apr 2026 · Result: 7.15%</p>
+        </article>
+        <article data-reveal>
+          <h3>AAROHAN AI Fellowship</h3>
+          <p>Batch 2026</p>
+        </article>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-title" data-reveal>
+        <h2 id="contact-title">Contact</h2>
+        <p>
+          I’m open to internship and full-time opportunities. Find me on GitHub,
+          LinkedIn, or CareerEzi, or send me a message below.
+        </p>
+        <ul>
+          <li>
+            <a href="https://github.com/anithavanthala" target="_blank" rel="noopener noreferrer">
+              GitHub
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://linkedin.com/in/vanthala-anitha-a6b715437"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="https://www.careerezi.com/u/anitha" target="_blank" rel="noopener noreferrer">
+              CareerEzi
+            </a>
+          </li>
+        </ul>
+
+        <form id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="contact-name">Name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" required />
+            <p class="form-error" id="contact-name-error" aria-live="polite"></p>
+          </div>
+          <div class="form-field">
+            <label for="contact-email">Email</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" required />
+            <p class="form-error" id="contact-email-error" aria-live="polite"></p>
+          </div>
+          <div class="form-field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" required></textarea>
+            <p class="form-error" id="contact-message-error" aria-live="polite"></p>
+          </div>
+          <button class="form-submit" type="submit">Send message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Vanthala Anitha</p>
+    </footer>
+    <script src="script.js" defer></script>
+  </body>
+</html>
